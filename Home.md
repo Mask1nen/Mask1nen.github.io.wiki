@@ -1,1 +1,1 @@
-Welcome to the Mask1nen.github.io wiki!
+Beep boop viewbot!
