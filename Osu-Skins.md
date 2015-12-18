@@ -1,7 +1,10 @@
 My osu skins:  
   
-[Version 1](http://puu.sh/m0ehB/84454279d6.osk)  
+# [Version 1](http://puu.sh/m0ehB/84454279d6.osk)  
+![](http://puu.sh/m0eLG/9e893c3b0a.jpg)  
   
-[Version 2](http://puu.sh/m0eiQ/f2f8a97f9d.osk)  
+# [Version 2](http://puu.sh/m0eiQ/f2f8a97f9d.osk)  
+![](http://puu.sh/m0ePX/5c2277bb63.jpg)  
   
-[Version 3](http://puu.sh/m0ek0/ee03c8d1c1.osk)
+# [Version 3](http://puu.sh/m0ek0/ee03c8d1c1.osk)  
+![](http://puu.sh/m0eBG/21df5ded05.jpg) 
